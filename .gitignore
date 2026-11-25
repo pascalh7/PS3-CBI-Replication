@@ -1,0 +1,21 @@
+# Von main.R erzeugt, wird nicht committet (D19)
+output/
+
+# Nur lokal: Originalpaket der Autoren, explorative Skripte, Entscheidungslog (V19, V20, D20, D22)
+authors_package/
+scratch/
+decisions.md
+*.zip
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+.Rproj.user
+.httr-oauth
+.quarto
