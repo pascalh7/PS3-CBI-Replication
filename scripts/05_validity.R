@@ -175,7 +175,7 @@ val_wcr <- function(data, rhs, B = 9999, seed = 20261126) {
     br  <- solve(crossprod(Xr), crossprod(Xr, y))
     fit <- drop(Xr %*% br)
     u   <- y - fit
-    t_star <- vapply(seq_len(B), function(b) tstat(fit + u * W[g, b])[k], numeric(1))
+    t_star <- vapply(seq_len(B), function(b) tstat(qr.resid(qd, fit + u * W[g, b]))[k], numeric(1))
     data.frame(term = rhs[k], t = t_obs[k],
                p_wcr = mean(abs(t_star) >= abs(t_obs[k])),
                G = G, B = B, row.names = NULL)
