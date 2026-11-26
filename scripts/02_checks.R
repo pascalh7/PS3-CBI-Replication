@@ -86,12 +86,8 @@ write.csv(desc_stats, here("output", "tables", "desc_stats.csv"), row.names = FA
 checks_log <- c(checks_log,
                 sprintf("Cutoffs: %.4f / %.4f", cuts[1], cuts[2]),
                 sprintf("Rohinflation: Mittel %.4f, Median %.4f",
-                        mean(pi_raw, na.rm = TRUE), median(pi_raw, na.rm = TRUE)))
+                        mean(pi_raw, na.rm = TRUE), median(pi_raw, na.rm = TRUE)),
+                sprintf("Abweichung von Gl. 11 > 1e-4: %d Jahre (D6)",
+                        sum(abs(panel$inflation - pi_raw / (1 + pi_raw)) > 1e-4, na.rm = TRUE)))
 writeLines(checks_log, here("output", "checks_log.txt"))
 message("02_checks: alle ", sum(grepl("OK$", checks_log)), " Checks OK")
-checks_log <- c(checks_log,
-                sprintf("Cutoffs: %.4f / %.4f", cuts[1], cuts[2]),
-                sprintf("Rohinflation: Mittel %.4f, Median %.4f",
-                        mean(pi_raw, na.rm = TRUE), median(pi_raw, na.rm = TRUE)),
-                sprintf("Abweichung von Gl. 11 > 1e-4: %d Jahre",
-                        sum(abs(panel$inflation - pi_raw / (1 + pi_raw)) > 1e-4, na.rm = TRUE)))
