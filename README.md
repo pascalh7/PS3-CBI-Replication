@@ -4,6 +4,9 @@ Partial replication of "When Does Policy Reform Work? The Case of Central Bank I
 *Brookings Papers on Economic Activity*, Spring 2008, 351–418.
 Course: Empirical Methods, HS 2026, Problem Set 3.
 
+## Setup
+Requires R >= 4.6. Run `renv::restore()` after cloning.
+
 ## How to run
 
 1. Open `cbi-replication.Rproj` in RStudio.
