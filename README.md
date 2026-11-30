@@ -45,7 +45,7 @@ Requires R >= 4.6 (developed with R 4.6.1/4.6.2; package versions in `renv.lock`
 ## Main assumptions and deviations from the original
 
 - Data: the authors' file is used unchanged, including the precomputed lags and leads.
-  Inflation is normalized as π/(1+|π|) in the data (the paper writes π/(1+π)); this only affects 16 deflation years.
+  Inflation is normalized as π/(1+|π|) in the data (the paper writes π/(1+π)); the two differ only in the 26 deflation years, noticeably (> 0.0001) in 16 of them.
 - Standard errors: Stata CR1 with all fixed-effect parameters counted (`fixest::ssc(K.fixef = "full")`);
   t and F tests with G − 1 degrees of freedom (51 in the full sample, 39 in the reform sample). Needed to match Stata exactly.
 - The paper labels the R² as "adjusted R²"; we report the (unadjusted) R², which matches the published values.

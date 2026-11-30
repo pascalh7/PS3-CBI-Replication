@@ -9,7 +9,6 @@
 #          V4 Ohne Qatar (Fn. 78)               -> Ausreisser
 #          V5 Leave-one-country-out             -> Wer trägt den Effekt?
 #          V6 Wild-Cluster-Bootstrap (WCR)      -> Inferenz mit wenigen Behandelten
-# Hinweis: vor Abgabe auf das kürzen, was im Bericht steht (V20)
 # Objekte: Präfix val_
 # =============================================================================
 
