@@ -16,7 +16,8 @@ scripts <- c(
   "04_figures.R",
   "05_validity.R",
   "06_extension.R",
-  "07_compare.R"
+  "07_compare.R",
+  "08_export_web.R"   # PS4: writes docs/data.js for the website
 )
 
 for (s in scripts) {

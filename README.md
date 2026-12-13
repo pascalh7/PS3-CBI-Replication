@@ -59,3 +59,7 @@ Requires R >= 4.6 (developed with R 4.6.1/4.6.2; package versions in `renv.lock`
 Original package: Daron Acemoglu, Data Archive, MIT,
 <https://economics.mit.edu/people/faculty/daron-acemoglu/data-archive>
 (entry "When Does Policy Reform Work"). The authors' code is not included in this repository.
+
+## Website (Problem Set 4)
+
+`docs/` is a static website (HTML/CSS/JavaScript, no build step) served with GitHub Pages from the `master` branch, folder `/docs`. All numbers come from `docs/data.js`, which `scripts/08_export_web.R` writes from the outputs of scripts 03 and 06. To update the site, rerun `main.R` and commit `docs/data.js`.
